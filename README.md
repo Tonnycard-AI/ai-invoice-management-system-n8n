@@ -8,7 +8,7 @@ An AI-powered financial operations automation project built with n8n to streamli
 
 This project demonstrates how businesses can combine AI document extraction with rule-based validation, financial record keeping, exception handling, and human oversight. It is designed for small businesses, accounting firms, procurement departments, and finance teams.
 
-![n8n invoice management workflow](workflow.png)
+
 
 ## Business problem
 
